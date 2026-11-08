@@ -41,7 +41,7 @@
 
 * **Seguridad:** Código de nivel de producción optimizado y protegido contra ingeniería inversa mediante técnicas avanzadas de ofuscación (**R8 / ProGuard**).
 
---
+---
 
 ## 📄 Licencia
 
