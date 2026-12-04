@@ -1,10 +1,10 @@
-# 🌡️ CpuTemp - Controlador de Gobernador Root ![Android](https://img.shields.io/badge/Android-181717?style=flat&logo=android&logoColor=green) ![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE) <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />
+# 🌡️ CpuTemp - Controlador de Gobernador Root ![Android](https://img.shields.io/badge/Android-181717?style=flat&logo=android&logoColor=green) ![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE) <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" />
 
 **🌡️ CpuTemp** Una herramienta avanzada de optimización de hardware para dispositivos Android rooteados. CpuTemp permite la gestión directa de las frecuencias del procesador y las políticas de gobernador mediante perfiles de rendimiento preconfigurados, evitando las restricciones del sistema para mantener un control térmico absoluto.
 
- <a href="https://github.com/Jaypsmall/CpuTemp/releases/download/root/CpuTemp_PRO_v1.3.0.apk">
-<img src="https://img.shields.io/badge/DOWNLOAD_CPUTEMP_PRO_v1.3.0_APK-181717?style=flat&logo=android&logoColor=green" alt="Descargar versión">
-</a>
+<a href="https://github.com/Jaypsmall/CpuTemp/releases/download/root/CpuTemp_PRO_v1.3.0.apk">
+    <img src="https://img.shields.io/badge/📥DESCARGAR_CPUTEMP_PRO_v1.3.0_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>
 
 ---
 
