@@ -5,6 +5,7 @@
 <a href="https://github.com/Jaypsmall/CpuTemp/releases/download/root/CpuTemp_PRO_v1.3.0.apk">
     <img src="https://img.shields.io/badge/📥DESCARGAR_CPUTEMP_PRO_v1.3.0_APK-181717?style=flat&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>
+
 <p>
   <a href="https://github.com/Jaypsmall/CpuTemp/issues/new">
     <img src="https://img.shields.io/badge/🐛_Reportar_fallo_/_Sugerir-1F2937?style=flat&logo=github&logoColor=yellow" alt="Reportar fallo o sugerir">
