@@ -3,8 +3,16 @@
 **🌡️ CpuTemp** Una herramienta avanzada de optimización de hardware para dispositivos Android rooteados. CpuTemp permite la gestión directa de las frecuencias del procesador y las políticas de gobernador mediante perfiles de rendimiento preconfigurados, evitando las restricciones del sistema para mantener un control térmico absoluto.
 
 <a href="https://github.com/Jaypsmall/CpuTemp/releases/download/root/CpuTemp_PRO_v1.3.0.apk">
-    <img src="https://img.shields.io/badge/📥DESCARGAR_CPUTEMP_PRO_v1.3.0_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+    <img src="https://img.shields.io/badge/📥DESCARGAR_CPUTEMP_PRO_v1.3.0_APK-181717?style=flat&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>
+<p>
+  <a href="https://github.com/Jaypsmall/CpuTemp/issues/new">
+    <img src="https://img.shields.io/badge/🐛_Reportar_fallo_/_Sugerir-1F2937?style=flat&logo=github&logoColor=yellow" alt="Reportar fallo o sugerir">
+  </a>
+  <a href="https://github.com/Jaypsmall/CpuTemp/discussions">
+    <img src="https://img.shields.io/badge/💬_Discussions-Feedback_y_PRs-111827?style=flat&logo=githubdiscussions&logoColor=FFD000" alt="Discussions">
+  </a>
+</p>
 
 ---
 
